@@ -1,0 +1,22 @@
+Suturing Skills Trainer
+
+All rights reserved for original code; third-party assets under their own licences.
+
+Original HTML, CSS, JavaScript, case text, animations, checklists, quizzes and
+drawings (except the third-party files named below) are © Zeyad Halawani.
+All rights reserved. Educational use of the published trainer is welcome.
+Do not assume you may republish, sell, or relicense the original code without
+permission from the author.
+
+Third-party assets keep their own licences:
+
+- Wikimedia Commons diagrams in assets/diagrams/ — public domain or
+  Creative Commons Attribution-ShareAlike (CC BY-SA 2.5 / 3.0 / 4.0),
+  used unchanged, with credit. See assets/diagrams/LICENSE.txt and
+  assets/diagrams/manifest.json. ShareAlike applies to those files and
+  to any adaptation of them.
+- Fonts in assets/fonts/ (DM Sans, Lexend, Noto Sans Arabic) —
+  SIL Open Font License 1.1. See assets/fonts/OFL.txt.
+
+The in-app About / Credits screen lists sources, including works that were
+consulted for ideas only and are not bundled.
