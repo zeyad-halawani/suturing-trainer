@@ -1,0 +1,55 @@
+Third-party diagrams bundled in this folder
+===========================================
+
+These files are included so the trainer can work fully offline. They are
+NOT released under the same terms as the trainer's original code and text.
+Keep this notice with the files if you copy them.
+
+1) Public domain (Werneuchen)
+   Files: chirurgenknoten-01.svg … 15.svg (no 06),
+          rueckstichnaht-01.svg … 07.svg,
+          rutschknoten-01.svg … 05.svg
+   Author: Werneuchen
+   Source: Wikimedia Commons, Category:SVG suture
+   https://commons.wikimedia.org/wiki/Category:SVG_suture
+   Licence: Public domain (as marked on Commons)
+   Commercial use: yes
+   Reuse in this trainer: knot comparison gallery, slip-knot stepped
+   animation, mattress / eversion teaching frames. Credit is given in the
+   About / Credits screen even though the licence does not require it.
+
+2) Creative Commons Attribution-ShareAlike 2.5
+   Files: Simple-interrupted-suture.svg,
+          Vertical-mattress-suture.svg,
+          Horizontal-mattress-suture.svg,
+          Subcuticular-suture.svg
+   Author: Olek Remesz (wiki-pl: Orem, commons: Orem)
+   Source: Wikimedia Commons
+   Licence: CC BY-SA 2.5 (also 2.0 and 1.0 as marked on the file pages)
+   https://creativecommons.org/licenses/by-sa/2.5/
+   Commercial use: yes, with attribution. Adaptations of THESE files must
+   be shared under a compatible ShareAlike licence.
+   Reuse in this trainer: static reference diagrams, used unchanged.
+
+3) Creative Commons Attribution-ShareAlike 3.0
+   Files: Simpleintterupted.svg, Vertical-mattress.svg, Horizontal-mattress.svg
+   Author: Wolfmankurd
+   Source: Wikimedia Commons
+   Licence: CC BY-SA 3.0
+   https://creativecommons.org/licenses/by-sa/3.0/
+   Commercial use: yes, with attribution and ShareAlike for adaptations
+   of these files.
+   Reuse in this trainer: small schematic icons, used unchanged.
+
+4) Creative Commons Attribution-ShareAlike 4.0
+   File: Continous-Horizontal-mattress-suture.svg
+   Author: Uwe Gille, using elements from Olek Remesz (Horizontal_mattress_suture.svg)
+   Source: Wikimedia Commons
+   Licence: CC BY-SA 4.0 (and earlier SA versions as marked)
+   https://creativecommons.org/licenses/by-sa/4.0/
+   Commercial use: yes, with attribution and ShareAlike for adaptations
+   of this file.
+   Reuse in this trainer: static reference diagram, used unchanged.
+
+Original animated SVG/JS drawings in assets/anim.js are new work for this
+trainer and are not derivatives of the CC BY-SA diagrams above.

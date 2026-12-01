@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="1200"
+   height="1200"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.44.1"
+   sodipodi:docname="Chirurgenknoten 01.svg"
+   sodipodi:docbase="F:\">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:cy="479.71223"
+     inkscape:cx="942.89357"
+     inkscape:zoom="0.35355339"
+     inkscape:window-height="977"
+     inkscape:window-width="1280"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:current-layer="svg2"
+     width="1200px"
+     height="1200px" />
+  <defs
+     id="defs4" />
+  <path
+     id="b23"
+     style="fill:none;stroke:#327ecd;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 556.78384,623.61226 C 524.78384,623.61226 492.78384,591.61226 492.78384,559.61226 L 492.78384,415.61226 C 492.78384,383.61226 524.78384,351.61226 556.78384,351.61226" />
+  <path
+     id="r14"
+     style="fill:none;stroke:#dd3232;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 585.48442,931.10677 C 585.48442,931.10677 430.40657,934.24629 371.71671,866.36404 C 313.02685,798.48179 298.69726,799.66269 305.47014,718.97474 C 312.24302,638.2868 351.29351,572.60364 398.80823,543.61226 C 446.32295,514.62088 540.78384,543.61226 540.78384,543.61226 C 588.78384,543.61226 604.78384,623.61226 668.78384,623.61226 M 668.78384,351.61226 C 604.78384,351.61226 588.78384,431.61226 540.78384,431.61226 L 412.78384,431.61226"
+     sodipodi:nodetypes="csssccccc" />
+  <path
+     id="b14"
+     style="fill:none;stroke:#327ecd;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 518.46085,928.27835 C 518.46085,928.27835 767.27007,939.77228 835.64475,866.23317 C 904.01944,792.69407 877.8342,774.17413 882.46926,690.69047 C 886.9557,609.88365 853.40178,567.65389 808.93017,543.61226 C 764.45856,519.57063 684.78384,543.61226 684.78384,543.61226 C 636.78384,543.61226 620.78384,623.61226 556.78384,623.61226 M 556.78384,351.61226 C 620.78384,351.61226 636.78384,431.61226 684.78384,431.61226 L 812.78384,431.61226"
+     sodipodi:nodetypes="csssccccc" />
+  <path
+     id="r23"
+     style="fill:none;stroke:#dd3232;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 668.78384,623.61226 C 700.78384,623.61226 732.78384,591.61226 732.78384,559.61226 L 732.78384,415.61226 C 732.78384,383.61226 700.78384,351.61226 668.78384,351.61226" />
+  <path
+     style="fill:#e9e7c2;fill-opacity:0.58823529;fill-rule:evenodd;stroke:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="M 33.59798,749.6232 L 33.59798,1171.7157 L 1168.2623,1171.7157 L 1168.2623,750.2801 L 695.52309,750.2801 L 602.18499,1038.7797 L 506.01847,750.2801 L 33.59798,749.6232 z "
+     id="path1933"
+     sodipodi:nodetypes="cccccccc" />
+  <rect
+     style="opacity:1;fill:#fcd7a4;fill-opacity:0.58823532;fill-rule:nonzero;stroke:black;stroke-width:4.00000191;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="rect2822"
+     width="473.76205"
+     height="31.112705"
+     x="30.842672"
+     y="717.51056" />
+  <rect
+     y="717.51056"
+     x="694.10791"
+     height="31.112705"
+     width="475.1759"
+     id="rect2824"
+     style="opacity:1;fill:#fcd7a4;fill-opacity:0.58823532;fill-rule:nonzero;stroke:black;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+</svg>

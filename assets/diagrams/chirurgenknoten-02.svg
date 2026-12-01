@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="1200"
+   height="700"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.44.1"
+   sodipodi:docname="Chirurgenknoten 02.svg"
+   sodipodi:docbase="F:\">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:cy="261.38737"
+     inkscape:cx="942.89357"
+     inkscape:zoom="0.35355339"
+     inkscape:window-height="977"
+     inkscape:window-width="1280"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:current-layer="svg2"
+     width="1200px"
+     height="700px" />
+  <defs
+     id="defs4" />
+  <path
+     id="r14"
+     style="fill:none;stroke:#327ecd;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 521.62334,379.87457 C 462.93348,311.99232 442.94704,301.85951 449.71992,221.17156 C 456.4928,140.48362 472.91587,120.0553 520.43059,91.063922"
+     sodipodi:nodetypes="css" />
+  <path
+     id="b14"
+     style="fill:none;stroke:#327ecd;stroke-width:32;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1"
+     d="M 524.1177,385.22034 C 524.1177,385.22034 638.23084,426.62239 704.81632,351.45943 C 744.90674,306.2046 773.28079,269.0898 745.98398,190.05887 C 727.843,137.53632 417.10323,177.33094 372.63162,153.28931"
+     sodipodi:nodetypes="csss" />
+  <path
+     style="fill:#e9e7c2;fill-opacity:0.58823529;fill-rule:evenodd;stroke:black;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="M 30.769553,234.84946 L 30.769553,656.94196 L 1165.4339,656.94196 L 1165.4339,235.50636 L 692.69466,235.50636 L 599.35656,524.00596 L 503.19004,235.50636 L 30.769553,234.84946 z "
+     id="path1933"
+     sodipodi:nodetypes="cccccccc" />
+  <rect
+     style="opacity:1;fill:#fcd7a4;fill-opacity:0.58823529;fill-rule:nonzero;stroke:black;stroke-width:4.00000191;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="rect2822"
+     width="473.76205"
+     height="31.112705"
+     x="28.014246"
+     y="202.73682" />
+  <rect
+     y="202.73682"
+     x="691.27948"
+     height="31.112705"
+     width="475.1759"
+     id="rect2824"
+     style="opacity:1;fill:#fcd7a4;fill-opacity:0.58823529;fill-rule:nonzero;stroke:black;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+  <path
+     sodipodi:type="arc"
+     style="opacity:1;fill:black;fill-opacity:0.58823529;fill-rule:nonzero;stroke:#327ecd;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+     id="path9050"
+     sodipodi:cx="79.195961"
+     sodipodi:cy="398.1409"
+     sodipodi:rx="25.455845"
+     sodipodi:ry="29.698484"
+     d="M 104.65181 398.1409 A 25.455845 29.698484 0 1 1  53.740116,398.1409 A 25.455845 29.698484 0 1 1  104.65181 398.1409 z"
+     transform="translate(376.1809,-240.4162)" />
+</svg>

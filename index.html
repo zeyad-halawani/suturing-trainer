@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Suturing Skills Trainer · Family Medicine</title>
+<meta name="description" content="Offline educational trainer for suturing and minor procedures: Saudi clinic cases, instruments, animated knots and stitches, wound assessment, checklists, local anaesthetic calculator, and quiz. Not for clinical use.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="14.5" fill="none" stroke="#8CDCC8" stroke-width="2"/>
+      <path d="M8 20c6-10 12-10 18 0" fill="none" stroke="#8CDCC8" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M22.5 13.2l3.2-4.2 1.6 2.2" fill="none" stroke="#F4C977" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="11" cy="19.5" r="1.4" fill="#8CDCC8"/>
+    </svg>
+    <div>
+      <b data-i="brand">Suturing Skills Trainer</b>
+      <small data-i="brandSub">Family Medicine · NGHA Medina · v2 · educational</small>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Modules" id="tabs"></nav>
+  <div class="tools">
+    <button class="tbtn" id="btnLang" title="English / العربية">ع</button>
+    <button class="tbtn" id="btnHelp" title="About this trainer" aria-label="About">?</button>
+  </div>
+</header>
+
+<main class="app" id="app"></main>
+
+<footer class="disc"><b data-i="discB">Educational simulation — not for clinical use.</b> <span data-i="disc">Content is for learning by family medicine residents and students. It does not replace local protocols, a supervising clinician, or manufacturer prescribing information. No data leaves this device.</span></footer>
+
+<div class="modal" id="splash" hidden>
+  <div class="mbox">
+    <span class="badge" data-i="eduOnly">Educational · not for clinical use</span>
+    <h1 data-i="splashH">Practise knots, stitches and decisions — offline</h1>
+    <p class="lead" data-i="splashLead">A phone-friendly skills trainer covering realistic clinic cases, instruments, animated knot tying and stitch types, wound assessment, OSCE-style checklists, a lidocaine dosing calculator, and a case-based quiz.</p>
+    <ul class="dl">
+      <li data-i="splash1">Watch play/pause/step animations of instrument ties, square knots, and common stitches.</li>
+      <li data-i="splash2">Work through a wound assessment and closure checklists, including abscess I&D, cyst excision and ingrown toenail.</li>
+      <li data-i="splash3">UI is available in English and Arabic; clinical teaching text stays in English.</li>
+    </ul>
+    <p class="muted" data-i="splashNote">Works offline from this file. Progress is stored only in this browser (localStorage). There are no courses, payments or certificates.</p>
+    <div class="row">
+      <button class="ab big" id="splashGo" data-i="start">Start learning</button>
+      <button class="ab ghost" id="splashLang">العربية</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/anim.js"></script>
+<script src="assets/cases.js"></script>
+<script src="assets/caseflow.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
